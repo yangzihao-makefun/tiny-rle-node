@@ -1,0 +1,1 @@
+import{readdirSync as R,readFileSync as F,writeFileSync as W,mkdirSync as M}from"fs";M("/output",{recursive:1});for(const f of R("/input"))if(f.endsWith(".in")){let[t,...s]=F("/input/"+f,"utf8").trim().split("\n");W("/output/"+f.slice(0,-3)+".out",s.slice(0,+t).map(x=>x.replace(/(.)\1*/g,(m,c)=>m.length+c)).join("\n")+"\n")}
